@@ -1,7 +1,6 @@
 # 🏢 HR-HUB ENTERPRISE - MYSQL VERSION
 
 **Enterprise HR System with Active Directory Integration**
-**ТОЛЬКО MYSQL! НИКАКОГО POSTGRESQL!**
 
 ## 🚀 БЫСТРЫЙ СТАРТ
 
