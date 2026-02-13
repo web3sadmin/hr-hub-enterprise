@@ -1,0 +1,25 @@
+# MYSQL ONLY - НИКАКОГО POSTGRESQL!
+default: &default
+  adapter: mysql2
+  encoding: utf8mb4
+  pool: <%= ENV.fetch("RAILS_MAX_THREADS") { 5 } %>
+  username: <%= ENV.fetch('MYSQL_USERNAME', 'root') %>
+  password: <%= ENV.fetch('MYSQL_PASSWORD', '') %>
+  host: <%= ENV.fetch('MYSQL_HOST', 'localhost') %>
+  port: <%= ENV.fetch('MYSQL_PORT', 3306) %>
+  socket: /var/run/mysqld/mysqld.sock
+  reconnect: true
+
+development:
+  <<: *default
+  database: hr_hub_development
+
+test:
+  <<: *default
+  database: hr_hub_test
+
+production:
+  <<: *default
+  database: hr_hub_production
+  username: <%= ENV['MYSQL_USERNAME'] %>
+  password: <%= ENV['MYSQL_PASSWORD'] %>
