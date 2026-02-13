@@ -13,7 +13,7 @@ gem 'bootsnap', require: false
 gem 'net-ldap', '~> 0.19'
 
 # JOBS & SCHEDULING
-gem 'sidekiq', '~> 7.2'
+gem 'sidekiq', '~> 8.1'
 gem 'whenever', '~> 1.0', require: false
 
 # FRONTEND
