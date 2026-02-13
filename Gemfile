@@ -22,7 +22,7 @@ gem 'turbo-rails', '~> 2.0'
 gem 'stimulus-rails', '~> 1.3'
 
 # AUTHORIZATION
-gem 'devise', '~> 4.9'
+gem 'devise', '~> 5.0'
 
 # PAGINATION
 gem 'pagy', '~> 6.5'
