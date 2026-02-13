@@ -1,4 +1,4 @@
-# 🏢 HR-HUB ENTERPRISE - MYSQL VERSION
+# 🏢 HR-HUB ENTERPRISE
 
 **Enterprise HR System with Active Directory Integration**
 
