@@ -25,7 +25,7 @@ gem 'stimulus-rails', '~> 1.3'
 gem 'devise', '~> 4.9'
 
 # PAGINATION
-gem 'pagy', '~> 6.5'
+gem 'pagy', '~> 43.4'
 
 group :development, :test do
   gem 'dotenv-rails', '~> 3.0'
