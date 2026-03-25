@@ -4,7 +4,7 @@ git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 ruby '3.3.0'
 
 # CORE - WITH MYSQL
-gem 'rails', '~> 7.1.3'
+gem 'rails', '~> 8.1.3'
 gem 'mysql2', '~> 0.5.6'     # ONLY MYSQL! НИКАКОГО POSTGRESQL!
 gem 'puma', '~> 6.4'
 gem 'bootsnap', require: false
