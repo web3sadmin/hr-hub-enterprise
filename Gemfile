@@ -17,7 +17,7 @@ gem 'sidekiq', '~> 7.2'
 gem 'whenever', '~> 1.0', require: false
 
 # FRONTEND
-gem 'tailwindcss-rails', '~> 2.3'
+gem 'tailwindcss-rails', '~> 4.4'
 gem 'turbo-rails', '~> 2.0'
 gem 'stimulus-rails', '~> 1.3'
 
